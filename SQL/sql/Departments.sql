@@ -1,0 +1,5 @@
+CREATE TABLE Department(
+	[Id] INT(1,1) NOT NULL PRIMARY KEY
+	[Financing] MONEY NOT NULL CHECK([Financing] > 0) DEFAULT 0,
+	[Name] NVARCHAR(100) NOT NULL UNIQUE
+)
